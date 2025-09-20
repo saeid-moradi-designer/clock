@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Analog Clock</title>
+      <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+      <div class="clock">
+            <!-- Clock numbers -->
+            <label class="label" style="--i:1"><span>1</span></label>
+            <label class="label" style="--i:2"><span>2</span></label>
+            <label class="label" style="--i:3"><span>3</span></label>
+            <label class="label" style="--i:4"><span>4</span></label>
+            <label class="label" style="--i:5"><span>5</span></label>
+            <label class="label" style="--i:6"><span>6</span></label>
+            <label class="label" style="--i:7"><span>7</span></label>
+            <label class="label" style="--i:8"><span>8</span></label>
+            <label class="label" style="--i:9"><span>9</span></label>
+            <label class="label" style="--i:10"><span>10</span></label>
+            <label class="label" style="--i:11"><span>11</span></label>
+            <label class="label" style="--i:12"><span>12</span></label>
+
+            <label class="line" style="--i: 1;"><span class="bar"></span></label>
+            <label class="line" style="--i: 2;"><span class="bar"></span></label>
+            <label class="line" style="--i: 3;"><span class="bar"></span></label>
+            <label class="line" style="--i: 4;"><span class="bar"></span></label>
+            <label class="line" style="--i: 5;"><span class="bar"></span></label>
+            <label class="line" style="--i: 6;"><span class="bar"></span></label>
+            <label class="line" style="--i: 7;"><span class="bar"></span></label>
+            <label class="line" style="--i: 8;"><span class="bar"></span></label>
+            <label class="line" style="--i: 9;"><span class="bar"></span></label>
+            <label class="line" style="--i: 10;"><span class="bar"></span></label>
+            <label class="line" style="--i: 11;"><span class="bar"></span></label>
+            <label class="line" style="--i: 12;"><span class="bar"></span></label>
+
+            <div class="compass-circle">
+                  <label><div class="red">N</div></label>
+                  <label style="--i: 1;"><div>E</div></label>
+                  <label style="--i: 2;"><div>S</div></label>
+                  <label style="--i: 3;"><div>W</div></label>
+            </div>
+
+            <!-- Indicator & hands -->
+            <div class="indicator">
+                  <div class="hand hour"></div>
+                  <div class="hand minute"></div>
+                  <div class="hand second"></div>
+            </div>
+      </div>
+      <div class="mode-switch">Dark Mode</div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
